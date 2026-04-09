@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
